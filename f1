@@ -1,0 +1,3 @@
+mkdir d1
+touch f1 f2
+echo "this is git" > t2
